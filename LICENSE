@@ -1,0 +1,62 @@
+SOUL SERVER v1.0
+SOFTWARE LICENCE
+TUFF SOUL LABS
+
+A free-to-use proprietary licence for personal and internal business use.
+
+Copyright and software rights remain with TUFF SOUL LABS and the respective third-party rights holders. This is a proprietary freeware licence, not an open-source licence.
+
+1. Permission to use
+
+Subject to this Licence, TUFF SOUL LABS grants you a limited, non-exclusive and non-transferable right to download, install and use the official SOUL SERVER v1.0 release free of charge for personal use or ordinary internal business/organisational use. No separate commercial-use licence is required for that internal use.
+
+2. Permitted copies and backups
+
+You may install the official release on devices you own or are authorised to administer. You may make reasonable backup copies for your own use, provided copyright and other notices remain intact. To share SOUL SERVER with another person or organisation, direct them to the official repository: TUFF SOUL LABS · SOUL SERVER (https://github.com/tuffsoul-labs/SOUL-SERVER).
+
+3. Restrictions
+
+Except where applicable law expressly permits otherwise or TUFF SOUL LABS gives prior written permission, you must not:
+
+- sell, rent, lease, sublicense or commercially redistribute the software or any package containing it;
+- upload, mirror, host or distribute copies of the installer or portable package through unofficial channels;
+- modify, adapt, translate, create derivative works from or repackage the software;
+- remove or alter copyright, attribution, branding or proprietary notices;
+- use TUFF SOUL LABS or SOUL SERVER branding in a way that suggests endorsement, affiliation or an official release without permission;
+- reverse engineer, decompile or disassemble the software, except to the extent such restriction is prohibited by applicable law;
+- use the software to violate law, infringe rights, or gain unauthorised access to systems or data.
+
+4. Ownership and third-party components
+
+The licence does not transfer ownership of the software, source code, design, branding or other intellectual property. TUFF SOUL LABS retains the rights it owns in the original SOUL SERVER materials. The software may include third-party components that remain subject to their respective copyright notices and licence terms. Those third-party terms prevail where they grant rights that cannot be restricted by this Licence.
+
+4.1 Microsoft runtime components
+
+The Windows distribution may include Microsoft runtime components, including Microsoft Visual C++ runtime files such as VCRUNTIME140.dll. These components are owned by Microsoft and are not licensed to you by TUFF SOUL LABS. Their use and any redistribution are governed by the applicable Microsoft licence terms and redistribution requirements, which apply in addition to this Licence.
+
+You must not remove, alter or obscure Microsoft copyright, trademark, patent or other proprietary notices; use Microsoft names or marks to imply that SOUL SERVER is made, sponsored, certified or endorsed by Microsoft; use or redistribute Microsoft runtime components on platforms other than Microsoft operating systems or supported Microsoft runtime/application platforms; or include those components in malicious, deceptive or unlawful software. You must not extract, separately distribute, modify, or repackage Microsoft runtime components except where the applicable Microsoft terms expressly permit it.
+
+Nothing in this Licence grants permission to redistribute a Microsoft component where that permission has not otherwise been obtained. Anyone distributing SOUL SERVER or a package containing Microsoft runtime components is responsible for ensuring that the distribution is authorised under the applicable Microsoft terms. For Microsoft's current requirements, see Redistribute Visual C++ files (https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files) and the Microsoft licence terms directory (https://visualstudio.microsoft.com/license-terms/).
+
+5. Free services and availability
+
+SOUL SERVER may include services, features or functionality provided free of charge. TUFF SOUL LABS reserves the right, at its discretion and to the extent permitted by applicable law, to modify, restrict, suspend or discontinue any such free service or feature at any time, with or without prior notice. Continued availability is not guaranteed, and users are not entitled to require continuation or obtain permission before such a change. This clause does not authorise deletion of files stored locally on your device or override rights and obligations that cannot lawfully be excluded.
+
+6. Updates and termination
+
+TUFF SOUL LABS may issue updates or discontinue distribution and support. This Licence remains in effect until terminated. It may terminate automatically if you materially breach its restrictions. Upon termination, stop using and delete copies of the software in your control, except copies you must retain by law. Provisions concerning ownership, restrictions, disclaimers, liability and applicable law continue as appropriate.
+
+7. Disclaimer and liability
+
+To the fullest extent permitted by applicable law, the software is supplied “as is” and “as available”, without warranties of uninterrupted operation, error-free performance or fitness for a particular purpose. To the fullest extent permitted by law, TUFF SOUL LABS is not liable for indirect or consequential loss, loss of profits, business interruption or data loss arising from use of the software. Nothing excludes liability or user rights that applicable law does not permit to be excluded or limited.
+
+8. Contact and applicable law
+
+Questions about this Licence: tuffsoul.labs@proton.me. This Licence is subject to applicable laws. Nothing in it limits rights or protections that cannot lawfully be excluded or restricted.
+
+---
+
+This plain-text file is the repository-readable copy of the Software Licence published at:
+https://tuffsoul-labs.github.io/SOUL-SERVER/license.html
+
+The website licence page remains the canonical formatted presentation. This copy is provided so the licence terms are readable directly from the GitHub repository.
