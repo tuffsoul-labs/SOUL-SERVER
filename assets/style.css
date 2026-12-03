@@ -32,3 +32,17 @@
 .download-grid+.notice{margin-top:28px;padding:22px 25px;line-height:1.75}
 .download-grid+.notice strong{display:block;margin-bottom:5px}
 @media(max-width:760px){.brand-icon{width:46px;height:46px;flex-basis:46px}.brand-icon img{width:40px;height:40px}.brand-copy{font-size:18px}.download-grid>.card{padding:23px}.download-grid+.notice{margin-top:22px;padding:18px}}
+
+
+/* Troubleshooting page – dialogue box spacing */
+.content > .notice {
+    margin-bottom: 24px;
+}
+
+.content > .guide-section {
+    margin-bottom: 24px;
+}
+
+.guide-section .notice {
+    margin: 24px 0;
+}
