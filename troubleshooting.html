@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SOUL SERVER troubleshooting: installation locations, Windows permissions, launch problems, network access and uploads."><meta name="theme-color" content="#090711">
+<title>Troubleshooting · SOUL SERVER</title><link rel="icon" href="assets/SOUL_SERVER.ico" sizes="any"><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav wrap"><a class="brand" href="index.html"><span class="brand-icon"><img src="assets/soul-server-emblem.png" alt=""></span><span class="brand-copy">SOUL <span class="brand-accent">SERVER</span><small>TUFF SOUL LABS</small></span></a>
+<nav class="navlinks"><a href="downloads.html">Downloads</a><a href="installation.html">Installation</a><a href="safety.html">Safety</a><a href="troubleshooting.html" aria-current="page">Troubleshooting</a></nav></header>
+<main class="wrap">
+<section class="pagehead"><div class="eyebrow">HELP · COMMON PROBLEMS</div><h1>Let's get SOUL SERVER <span class="grad">working again.</span></h1><p class="lead">Simple checks and practical steps for installation, Windows permissions, startup, network access and file transfers.</p></section>
+<article class="content">
+<div class="notice"><strong>Start here:</strong> If SOUL SERVER does not launch, first check where it is installed or extracted. Some Windows security settings and managed-device policies restrict applications in particular folders. Moving the complete application to another location that your Windows account is permitted to use may resolve a location-related problem. This is a troubleshooting step, not a guaranteed fix.</div>
+
+<section class="guide-section">
+<div class="eyebrow">01 · INSTALLATION LOCATION</div><h2>SOUL SERVER does not open or stops during startup</h2>
+<p>A possible cause is a folder permission or security-policy restriction. This has been observed during real-world testing when a Portable package was kept in a restricted Downloads location. Moving the complete package to a permitted location allowed it to launch.</p>
+<h3>If you use the Portable ZIP</h3>
+<ol class="steps">
+<li><strong>Close SOUL SERVER completely.</strong><br>If it is partly running, close its window and confirm that the server has stopped.</li>
+<li><strong>Extract the complete ZIP again, if necessary.</strong><br>Right-click the ZIP and select <strong>Extract All</strong>. Do not run the application from inside the ZIP preview.</li>
+<li><strong>Choose another permitted folder.</strong><br>For example, create a dedicated folder under your user profile or use another internal drive where your Windows account has permission to create and modify files. Avoid a folder that your organisation or Windows security policy restricts.</li>
+<li><strong>Move the entire extracted folder.</strong><br>Keep <code>SOUL_SERVER.exe</code>, the <code>_internal</code> folder, the launcher files and the <code>data</code> folder together. Never move only the EXE.</li>
+<li><strong>Launch using the supplied launcher.</strong><br>Double-click <code>Launch_SOUL_SERVER.vbs</code>. Do not open <code>SOUL_SERVER.exe</code> directly as the normal portable startup method.</li>
+</ol>
+<h3>If you use the Setup EXE</h3>
+<ol class="steps">
+<li><strong>Run the official installer.</strong><br>The default destination is <code>C:\Program Files\TUFF SOUL LABS\SOUL SERVER</code>.</li>
+<li><strong>Review the destination step.</strong><br>The installer allows you to choose a different installation folder. If the default location is causing a specific permission or policy problem, select another location approved for application installation on your PC.</li>
+<li><strong>Complete setup and launch normally.</strong><br>Use the Start Menu or desktop shortcut. Do not move individual installed files manually.</li>
+</ol>
+<div class="notice"><strong>Important:</strong> Program Files is a normal, protected Windows application location and is not inherently a problem. The installer stores runtime data separately under <code>%LOCALAPPDATA%\TUFF SOUL LABS\SOUL SERVER</code>. Do not change the installation location unless you are troubleshooting a real access or startup problem. On a school, office or managed computer, ask the administrator which locations are permitted.</div>
+<p><strong>Using a USB drive:</strong> A USB drive can help determine whether the original folder location is involved. For regular use, a suitable internal drive is generally preferable. If you run the Portable edition from USB, keep the drive connected and do not remove it while SOUL SERVER is running.</p>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">02 · WINDOWS SECURITY</div><h2>Windows or the browser warns about the download or application</h2>
+<p>Windows SmartScreen, Smart App Control, Microsoft Defender, other antivirus products and browser download protection can make different decisions depending on the device, file reputation and security policy. SOUL SERVER v1.0 is unsigned, so warnings may occur on some systems.</p>
+<ol>
+<li>Confirm that the download came from the <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/releases">official SOUL SERVER GitHub Releases</a> page or the official website's download link.</li>
+<li>Compare the downloaded file's SHA-256 hash with the checksum published for that exact release asset, when provided.</li>
+<li>Read the exact warning and check Windows Security protection history for the reported event.</li>
+<li>If the file is blocked, or the source or warning is unclear, stop and contact support or your device administrator.</li>
+</ol>
+<div class="notice"><strong>Keep your protection enabled.</strong> Do not disable Microsoft Defender, SmartScreen, Smart App Control, Controlled Folder Access or your organisation's security controls just to run the application. Do not blindly choose “Run anyway”, create broad antivirus exclusions or unblock a file whose origin you have not verified.</div>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">03 · MISSING FILES</div><h2>A missing-file error appears</h2>
+<ul>
+<li>For Portable, extract the complete ZIP again into a new folder.</li>
+<li>Keep the launcher, <code>SOUL_SERVER.exe</code>, <code>_internal</code> and all bundled files together.</li>
+<li>Do not rename, delete or separate application components.</li>
+<li>For Setup, use the installed shortcut. If files appear to be missing, close the app and repair the installation by running the official installer again, or contact support.</li>
+</ul>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">04 · NETWORK ACCESS</div><h2>Your phone or another computer cannot connect</h2>
+<ol>
+<li>Make sure the PC running SOUL SERVER and the other device are connected to the same trusted home Wi-Fi or LAN.</li>
+<li>Check that the server is running and that you are using the current visitor address or QR code shown by the app.</li>
+<li>Check that the PC is not connected through a guest network, VPN route or Wi-Fi setting that isolates devices from one another.</li>
+<li>If Windows Firewall prompts you, allow SOUL SERVER only on a trusted <strong>Private</strong> network when appropriate. Do not enable Public-network access just to test.</li>
+<li>Try again after confirming that both devices can communicate on the same local network.</li>
+</ol>
+<div class="notice"><strong>Network safety:</strong> SOUL SERVER v1.0 uses HTTP, not HTTPS. Use trusted private networks only. Do not use public Wi-Fi, configure router port forwarding or expose SOUL SERVER to the public internet.</div>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">05 · UPLOADS & SHARED FOLDERS</div><h2>Uploads fail or a folder cannot be accessed</h2>
+<ul>
+<li>Confirm that the selected shared folder or upload destination still exists.</li>
+<li>Check that the Windows account running SOUL SERVER has the required access to that folder.</li>
+<li>Check available disk space and whether the drive is connected.</li>
+<li>Check whether the destination is read-only or managed by another application or administrator.</li>
+<li>Try a permitted test folder that you own. Do not grant broad permissions to an entire drive as a workaround.</li>
+</ul>
+<p>Visitors can access only the folders and actions made available by the server owner. Review your sharing and upload settings before publishing.</p>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">06 · DIAGNOSTIC LOGS</div><h2>Where can I find startup logs?</h2>
+<p>If SOUL SERVER has attempted to start, the launcher may create diagnostic files. Their presence depends on how far startup progressed; some files may be absent or empty.</p>
+<ul>
+<li><strong>Portable:</strong> Open the <code>data</code> folder inside the complete extracted application folder.</li>
+<li><strong>Setup installation:</strong> Open <code>%LOCALAPPDATA%\TUFF SOUL LABS\SOUL SERVER</code>.</li>
+</ul>
+<p>Look for <code>launcher_diagnostic.log</code>, <code>runtime_stderr.log</code> and <code>runtime_stdout.log</code>. If you contact support, include relevant error lines but remove private information, PINs, private URLs and personal file paths where possible.</p>
+</section>
+
+<section class="guide-section">
+<div class="eyebrow">07 · STILL NEED HELP?</div><h2>Contact TUFF SOUL LABS</h2>
+<p>If the steps above do not solve the problem, report it through <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/issues">official GitHub Issues</a> or email <a href="mailto:tuffsoul.labs@proton.me">tuffsoul.labs@proton.me</a>.</p>
+<p>To help us investigate, include:</p>
+<ul>
+<li>Your Windows version and SOUL SERVER package version.</li>
+<li>Whether you use Portable ZIP or Setup EXE.</li>
+<li>The installation or extraction location (do not include your personal username).</li>
+<li>What you were doing, what you expected and what happened instead.</li>
+<li>The exact error message and relevant diagnostic log lines, after removing secrets.</li>
+</ul>
+<p><strong>Please do not send</strong> passwords, visitor or admin PINs, private admin links or QR codes, personal files, or unredacted security logs.</p>
+</section>
+
+<p>Also see the <a href="installation.html">Installation Guide</a> and <a href="safety.html">Safety Guidelines</a>.</p>
+</article>
+</main>
+<footer class="footer"><div class="wrap"><div class="footerrow"><span>© TUFF SOUL LABS · SOUL SERVER</span><span>Windows 11 x64 · Local Wi-Fi / LAN file sharing</span></div>
+<div class="legal-links"><a href="terms.html">Terms</a><a href="license.html">Software licence</a><a href="privacy.html">Privacy</a><a href="https://github.com/tuffsoul-labs/SOUL-SERVER/issues">GitHub Issues</a><a href="mailto:tuffsoul.labs@proton.me">Contact</a></div></div></footer>
+</body></html>
