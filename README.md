@@ -13,6 +13,7 @@
   <a href="https://tuffsoul-labs.github.io/SOUL-SERVER/index.html">Official Website</a> ·
   <a href="https://tuffsoul-labs.github.io/SOUL-SERVER/downloads.html">Downloads</a> ·
   <a href="https://tuffsoul-labs.github.io/SOUL-SERVER/installation.html">Installation Guide</a> ·
+  <a href="https://tuffsoul-labs.github.io/">TUFF SOUL LABS Parent Website</a> ·
   <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/releases/tag/v1.0.0">Latest Release</a>
 </p>
 
