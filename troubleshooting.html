@@ -47,15 +47,29 @@
 </section>
 
 <section class="guide-section">
-<div class="eyebrow">02 · WINDOWS SECURITY</div><h2>Windows or the browser warns about the download or application</h2>
-<p>Windows SmartScreen, Smart App Control, Microsoft Defender, other antivirus products and browser download protection can make different decisions depending on the device, file reputation and security policy. SOUL SERVER v1.0 is unsigned, so warnings may occur on some systems.</p>
+<div class="eyebrow">02 · WINDOWS SECURITY</div><h2>Windows displays "Windows protected your PC"</h2>
+<p>SOUL SERVER v1.0 is unsigned. On some Windows devices, Microsoft Defender SmartScreen may show <strong>"Windows protected your PC"</strong> and describe the application as unrecognized. This is a reputation warning; by itself, it does not establish that the application contains malware, and it does not certify that the file is safe.</p>
+
+<h3>Before considering the launch option</h3>
 <ol>
-<li>Confirm that the download came from the <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/releases">official SOUL SERVER GitHub Releases</a> page or the official website's download link.</li>
-<li>Compare the downloaded file's SHA-256 hash with the checksum published for that exact release asset, when provided.</li>
-<li>Read the exact warning and check Windows Security protection history for the reported event.</li>
-<li>If the file is blocked, or the source or warning is unclear, stop and contact support or your device administrator.</li>
+<li>Download the installer only from the <a href="https://tuffsoul-labs.github.io/SOUL-SERVER/downloads.html">official SOUL SERVER downloads page</a> or the <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/releases">official GitHub Releases</a> page.</li>
+<li>Confirm that the filename matches the official release asset. The Setup installer currently published for v1.0 is <code>SOUL_SERVER_v1.0_Setup.exe</code>.</li>
+<li>Verify the installer’s SHA-256 checksum against the value published in the <a href="https://github.com/tuffsoul-labs/SOUL-SERVER/releases/tag/v1.0.0">v1.0.0 release</a> file <code>SHA256SUMS.txt</code>. You can calculate the downloaded file’s hash in PowerShell with:
+<pre><code>Get-FileHash ".\SOUL_SERVER_v1.0_Setup.exe" -Algorithm SHA256</code></pre>
+The Setup installer’s published SHA-256 value is:
+<code>47dbc67fa93f0e2e9b6394002043058f9da50501f2020278349b56da0dec1cf2</code>.
+</li>
 </ol>
-<div class="notice"><strong>Keep your protection enabled.</strong> Do not disable Microsoft Defender, SmartScreen, Smart App Control, Controlled Folder Access or your organisation's security controls just to run the application. Do not blindly choose “Run anyway”, create broad antivirus exclusions or unblock a file whose origin you have not verified.</div>
+
+<h3>For this specific SmartScreen warning</h3>
+<ol>
+<li>On the <strong>"Windows protected your PC"</strong> screen, select <strong>More info</strong>.</li>
+<li>Review the publisher/application details and confirm that the file is the verified SOUL SERVER installer you downloaded from the official source.</li>
+<li>If the SHA-256 checksum matches and the warning is specifically the SmartScreen unrecognized-app warning, Windows may show <strong>Run anyway</strong>. You may choose it only after completing these checks and deciding to trust the verified file.</li>
+</ol>
+
+<div class="notice"><strong>Do not use these steps for other security alerts.</strong> If Microsoft Defender reports malware, quarantines the file, or Smart App Control or an organisation’s security policy blocks it, do not select an override or create an exclusion. Stop and contact TUFF SOUL LABS or your device administrator. If the checksum does not match, do not run the file.</div>
+<p>You do not need to turn off Microsoft Defender, SmartScreen or antivirus protection to respond to this specific, verified SmartScreen reputation warning. Keep Windows security protections enabled.</p>
 </section>
 
 <section class="guide-section">
